@@ -231,6 +231,35 @@ footer{padding:28px 0;font-size:.95rem;color:#F3E3CF;text-align:center}
   </div>
 </nav>
 
+<section id="exceptionnel" class="excep" aria-labelledby="excep-h">
+<style>
+.excep{background:#5A321C;color:#FBF1E3;text-align:center;padding:26px 18px 28px}
+.excep .ex-kicker{margin:0 0 6px;font:700 .85rem/1.3 "Figtree",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#E8B27A}
+.excep h2{margin:0 0 14px;font-family:"Bagel Fat One",system-ui,sans-serif;font-weight:400;font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.1;color:#FBF1E3}
+.excep .ex-days{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:0 auto 18px;max-width:640px}
+.excep .ex-day{flex:1 1 240px;background:rgba(251,241,227,.1);border:1.5px solid rgba(251,241,227,.35);border-radius:16px;padding:12px 14px}
+.excep .ex-day b{display:block;font-size:1.2rem;line-height:1.3}
+.excep .ex-day span{display:block;font-size:1.5rem;font-weight:700;line-height:1.3;color:#F3C58F}
+.excep .btn{background:#F3E1C4;color:#2E1C14}
+</style>
+  <p class="ex-kicker">Créneaux exceptionnels · retrait uniquement</p>
+  <h2 id="excep-h">Ouvert cette semaine</h2>
+  <div class="ex-days">
+    <div class="ex-day"><b>Lundi 21 décembre</b><span>14 h – 21 h</span></div>
+    <div class="ex-day"><b>Mardi 22 décembre</b><span>9 h – 13 h 30</span></div>
+  </div>
+  <a class="btn" href="https://cal.com/vegamisu/retrait" target="_blank" rel="noopener">Réserver un retrait</a>
+<script>
+(function(){
+  try {
+    if (Date.now() > Date.parse("2026-12-22T13:30:00+01:00")) {
+      var el = document.getElementById("exceptionnel"); if (el) el.remove();
+    }
+  } catch(e) {}
+})();
+</script>
+</section>
+
 <header id="top" class="hero block b1 home">
   <div class="wrap hero-grid">
     <div class="hero-intro">
